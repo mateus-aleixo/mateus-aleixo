@@ -1,4 +1,4 @@
-I'm finishing an MSc in Data Science at the University of Aveiro, where I'm also a research fellow on an EU-cofunded industrial project. My thesis is a machine learning system for quoting injection moulds, built with an automotive mould maker.
+I have an MSc in Data Science from the University of Aveiro, where I'm also a research fellow on an EU-cofunded industrial project. My thesis is a machine learning system for quoting injection moulds, built with an automotive mould maker.
 
 <table>
 <tr>
